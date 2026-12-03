@@ -112,3 +112,14 @@ Project screenshots will be added here.
 1. Import the project into Eclipse.
 2. Open the main package.
 3. Run Main.java.
+
+   ## GUI Screenshots
+
+### Dashboard
+![Dashboard](ss1.PNG)
+
+### Student Registration
+![Student Registration](ss2.PNG)
+
+### Course Enrollment
+![Course Enrollment](ss3.PNG)
