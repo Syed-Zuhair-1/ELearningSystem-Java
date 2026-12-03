@@ -106,7 +106,53 @@ LearnHub is a Java-based E-Learning Management System developed using Object-Ori
 - Dependency Inversion Principle (DIP)
 
 ### Screenshots
-Project screenshots will be added here.
+### Component Diagram
+![Component Diagram](comp.PNG)
+
+### Dependency Inversion Principle
+![DIP](dip.PNG)
+
+### Course Enrollment
+![Course Enrollment](enrollcourse.PNG)
+
+### Error State
+![Error State](errorstate.PNG)
+
+### GUI Concepts
+![GUI Concepts](guicons.PNG)
+
+### Inheritance
+![Inheritance](inh.PNG)
+
+### Instructor
+![Instructor](instructor.PNG)
+
+### Learning
+![Learning](learning.PNG)
+
+### Main Class
+![Main Class](main.PNG)
+
+### Mobile Banking
+![Mobile Banking](mb.PNG)
+
+### Payable Interface
+![Payable](payable.PNG)
+
+### Print Menu
+![Print Menu](printmenu.PNG)
+
+### Registration
+![Registration](reg.PNG)
+
+### Register Student
+![Register Student](registerstudent.PNG)
+
+### User Java Part 1
+![User Java Part 1](userjavapart1.PNG)
+
+### User Java Part 2
+![User Java Part 2](userjavapart2.PNG)
 
 ### How to Run
 1. Import the project into Eclipse.
@@ -120,6 +166,20 @@ Project screenshots will be added here.
 
 ### Student Registration
 ![Student Registration](ss2.PNG)
+### Course Enrollment
+![Course Enrollment](ss3.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Course Enrollment
 ![Course Enrollment](ss3.PNG)
