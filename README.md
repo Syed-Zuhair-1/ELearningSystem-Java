@@ -70,3 +70,45 @@ java -cp out main.Main
 3. Menu **4** – complete all 4 lessons (repeat 4 times).
 4. Menu **5** – take the quiz (correct answers for Course 1: `2`, `3`, `3`).
 5. Menu **7** – get the certificate.
+# LearnHub – E-Learning Management System
+
+## Assignment 5 – Software Design & Analysis
+
+### Project Overview
+LearnHub is a Java-based E-Learning Management System developed using Object-Oriented Programming and SOLID design principles.
+
+### Technologies
+- Java
+- Java Swing
+- Object-Oriented Programming
+- Eclipse IDE
+
+### Project Packages
+- model
+- service
+- ui
+- main
+
+### Features
+- Student Registration
+- Course Management
+- Course Enrollment
+- Payment Processing
+- Lesson Completion
+- Learning Progress Tracking
+- Certificate Generation
+
+### SOLID Principles
+- Single Responsibility Principle (SRP)
+- Open/Closed Principle (OCP)
+- Liskov Substitution Principle (LSP)
+- Interface Segregation Principle (ISP)
+- Dependency Inversion Principle (DIP)
+
+### Screenshots
+Project screenshots will be added here.
+
+### How to Run
+1. Import the project into Eclipse.
+2. Open the main package.
+3. Run Main.java.
