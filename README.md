@@ -83,12 +83,33 @@ LearnHub is a Java-based E-Learning Management System developed using Object-Ori
 - Object-Oriented Programming
 - Eclipse IDE
 
-### Project Packages
-- model
-- service
-- ui
-- main
+### Project Packages and Classes
 
+**1. model**
+- User
+- Student
+- Instructor
+- Admin
+- Course
+- Lesson
+- Quiz
+- Question
+- Enrollment
+- Certificate
+- Payable
+- CardPayment
+- MobilePayment
+
+**2. service**
+- LearnHubService
+- PaymentFactory
+- DefaultPaymentFactory
+
+**3. ui**
+- LearnHubFrame
+
+**4. main**
+- Main
 ### Features
 - Student Registration
 - Course Management
@@ -104,6 +125,14 @@ LearnHub is a Java-based E-Learning Management System developed using Object-Ori
 - Liskov Substitution Principle (LSP)
 - Interface Segregation Principle (ISP)
 - Dependency Inversion Principle (DIP)
+  
+  ## SOLID Principles Summary
+
+- **SRP (Single Responsibility Principle):** Each class has one main responsibility. GUI tasks are separated from business logic.
+- **OCP (Open/Closed Principle):** New payment methods can be added without modifying existing payment logic.
+- **LSP (Liskov Substitution Principle):** Subclasses can be used wherever their parent class is expected.
+- **ISP (Interface Segregation Principle):** Classes depend only on the interfaces they need, such as Payable.
+- **DIP (Dependency Inversion Principle):** High-level components depend on abstractions rather than concrete implementations.
 
 ### Screenshots
 ### Component Diagram
