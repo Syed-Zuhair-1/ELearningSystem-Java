@@ -3,7 +3,7 @@
 Software Design & Analysis – Assignment 4 (Java implementation of the Assignment 3 class diagram)
 
 - **Student:** Syed Zuhair Asim
-- **Registration / Roll No.:** 24P-0584 (Section BCS-9A)
+- **Registration / Roll No.:** 24P-0584 
 - **Language / IDE:** Java (JDK 17+), Eclipse IDE
 - **Libraries:** none (only `java.util.Scanner` for console input)
 
